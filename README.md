@@ -361,5 +361,5 @@ Authentication, login, administration, and deployment features are outside the s
 
 1. Start MongoDB.
 2. Start the Spring Boot backend on port 8080.
-3. Start the React frontend on port 5173.
-4. Open `http://localhost:5173` in your browser.
+3. Start the React frontend on port 3000.
+4. Open `http://localhost:3000` in your browser.
